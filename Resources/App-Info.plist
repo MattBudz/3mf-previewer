@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>io.github.mattbudz.3mf-previewer</string>
+	<key>CFBundleName</key><string>3MF Previewer</string>
+	<key>CFBundleDisplayName</key><string>3MF Previewer</string>
+	<key>CFBundleExecutable</key><string>3MF Previewer</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleShortVersionString</key><string>0.1</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>12.0</string>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<!-- Same identifier that Bambu Studio declares, so previews also work without Bambu Studio. -->
+	<key>UTImportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key><string>com.bambulab.3mf</string>
+			<key>UTTypeDescription</key><string>3MF Model</string>
+			<key>UTTypeConformsTo</key><array><string>public.data</string></array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key><array><string>3mf</string></array>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

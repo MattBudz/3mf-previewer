@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>io.github.mattbudz.3mf-previewer.thumbnail</string>
+	<key>CFBundleName</key><string>ThumbnailExtension</string>
+	<key>CFBundleDisplayName</key><string>3MF Previewer</string>
+	<key>CFBundleExecutable</key><string>ThumbnailExtension</string>
+	<key>CFBundlePackageType</key><string>XPC!</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>LSMinimumSystemVersion</key><string>12.0</string>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key><string>com.apple.quicklook.thumbnail</string>
+		<key>NSExtensionPrincipalClass</key><string>ThumbnailExtension.ThumbnailProvider</string>
+		<key>NSExtensionAttributes</key>
+		<dict>
+			<!-- Apps declare different identifiers for .3mf. macOS uses only one of them on each Mac. -->
+			<key>QLSupportedContentTypes</key>
+			<array>
+				<string>com.bambulab.3mf</string>
+				<string>com.shapr3d.3d-manufacturing.3mf</string>
+				<string>com.microsoft.3mf</string>
+				<string>com.preview3mf.3mf-file</string>
+				<string>org.3mf.3mf</string>
+				<string>org.3mf.model</string>
+				<string>org.3mf.3dmanufacturing</string>
+				<string>org.3mf.threemfformat</string>
+				<string>org.3mf.threemfpackage</string>
+			</array>
+			<key>QLThumbnailMinimumDimension</key><integer>0</integer>
+		</dict>
+	</dict>
+</dict>
+</plist>
